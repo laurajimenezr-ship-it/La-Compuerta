@@ -50,6 +50,7 @@ nav button.principal:hover{background:#000}
 <p class="lema">En toda mediación alguien decide cuál voz llega a la sala. Aquí esa decisión está en una mano, y la pantalla delata lo que fue silenciado.</p>
 <nav>
   <button id="entrar-pieza" class="principal">Entrar a la pieza · 4 minutos</button>
+  <button data-ir="v-ensayo">De dónde viene · el ensayo digital</button>
   <button data-ir="v-voz">Marco teórico · la superposición de la voz</button>
   <button data-ir="v-inst">Proyección · hacia una instalación</button>
 </nav>
@@ -62,6 +63,20 @@ nav button.principal:hover{background:#000}
   L · clic sostenido a la derecha — dejar oír la voz de hoy<br>
   1 a 5 · saltar de movimiento &nbsp;·&nbsp; R · volver al comienzo
 </p>
+</div>
+  <div class="vista" id="v-ensayo"><button class="volver" data-ir="v-menu">← Menú</button>
+<h2>De dónde viene: el ensayo digital</h2>
+<p class="entrada">Esta pieza no empieza en el sonido. Empieza en un ensayo digital que llevaba meses discutiendo lo mismo por escrito, hasta que un hallazgo dejó de caber en el texto.</p>
+
+<p><i>Migraciones hacia adentro</i> es un ensayo digital de scroll sobre desplazamiento, formación y mirada en el cine indígena contemporáneo, construido alrededor de dos obras: las de Keratuma —Mileidy Orozco Domicó— y las de Luis Tróchez Tunubalá. Su tesis es que la migración decisiva de estos cineastas no es geográfica sino de posición: pasan de ser el objeto filmado a ser quienes deciden el encuadre. El sitio sostiene eso con texto, con un grafo de once conceptos que se declaran entre sí, y con los videos de las obras incrustados desde las plataformas donde viven.</p>
+
+<p>De las tres estrategias narrativas que se plantearon para ese material, la elegida fue el <b>contraplano</b>: poner frente a frente el archivo de 1958 —los arhuacos filmados por una misión ajena— y la cámara propia del presente. En el ensayo ese contraplano es un argumento: el lector baja por la página y entiende que las dos miradas son incompatibles. Pero leer que dos miradas son incompatibles no es lo mismo que no poder oírlas al tiempo.</p>
+
+<p>Entre el ensayo y esta pieza hay dos pasos intermedios. El primero fue <i>El eje vacío</i>, la renarración que trasladó el contraplano de la página al eje estéreo: si las dos miradas se oponen, que ocupen lados opuestos y que el centro quede vacío. El segundo fue <i>Quién habla</i>, el piloto sonoro de cuatro minutos en cinco movimientos que es el audio que corre aquí dentro. <i>La compuerta</i> agrega lo único que faltaba: alguien que decida, en vivo, cuál de las dos voces llega a la sala.</p>
+
+<p>Hay además un hallazgo que no vino del contenido sino de los archivos del sitio, y que es el que vuelve necesaria la pieza. El material de 1958 está alojado localmente, en el repositorio, sin referencia de catálogo registrada. Las obras contemporáneas, en cambio, no están alojadas: viven en servidores ajenos —Vimeo, YouTube, RTVCPlay— y el ensayo las invoca por enlace. El resultado es una asimetría que nadie decidió: la mirada ajena de 1958 está mejor conservada y es más apropiable que las obras de quienes hoy filman por su cuenta. El ensayo puede señalar esa asimetría en una nota. Esta pieza la pone en las manos de quien la ejecuta.</p>
+
+<p class="refs">Ensayo digital: <i>Migraciones hacia adentro</i> · laurajimenezr-ship-it.github.io/Migraciones-hacia-adentro<br>Cadena de producción: ensayo de scroll → <i>El eje vacío</i> (renarración) → <i>Quién habla</i> (piloto sonoro) → <i>La compuerta</i> (performance)</p>
 </div>
   <div class="vista" id="v-voz"><button class="volver" data-ir="v-menu">← Menú</button>
 <h2>La superposición de la voz</h2>
@@ -509,7 +524,7 @@ function reloj(s) {
   var capa = document.getElementById('capa');
   var btn  = document.getElementById('btn-menu');
   function ver(id){
-    ['v-menu','v-voz','v-inst'].forEach(function(k){
+    ['v-menu','v-ensayo','v-voz','v-inst'].forEach(function(k){
       document.getElementById(k).classList.toggle('on', k === id);
     });
     capa.scrollTop = 0;
